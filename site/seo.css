@@ -56,3 +56,4 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 @media(min-width:900px){.mbar{display:none}footer{padding-bottom:22px}}
 @media(max-width:899px){.pa-fab{bottom:calc(84px + env(safe-area-inset-bottom))!important}}
 @media(max-width:520px){.top .lbl{display:none}.logo span{font-size:15px}.block{padding:18px}body{font-size:17px}}
+.rea{display:grid;grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:10px;margin-top:14px}.rea figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}.rea img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}.rea figcaption{padding:10px 12px;font-size:15px;line-height:1.35;color:var(--ink-2)}
