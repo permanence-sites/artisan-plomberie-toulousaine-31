@@ -95,6 +95,8 @@ window.paOpen=open;
 fab.addEventListener('click',()=>open());panel.querySelector('.pa-x').addEventListener('click',close);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.classList.contains('open'))close()});
 document.querySelectorAll('[data-open-assistant]').forEach(b=>b.addEventListener('click',()=>open({photo:b.hasAttribute('data-photo')})));
+/* ouverture directe : lien /contact, QR code (?assistant=1) ou ancre #assistant */
+try{const q=new URLSearchParams(location.search);if(q.has('assistant')||location.hash==='#assistant'){setTimeout(()=>open(),350)}}catch(e){}
 
 /* bulle d'accroche : une fois par session, après 14 s, jamais si l'assistant a déjà été ouvert */
 function hideTease(){if(tease){tease.remove();tease=null}}
