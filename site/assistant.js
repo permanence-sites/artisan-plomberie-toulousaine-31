@@ -75,7 +75,7 @@ panel.innerHTML=`<div class="pa-h"><span class="av">${avImg}</span><div class="t
 <div class="pa-m" aria-live="polite"></div><div class="pa-c"></div>
 <div class="pa-f"><button type="button" class="cam" aria-label="Envoyer une photo du problème">${icCam}</button><input type="text" placeholder="Décrivez votre problème…" aria-label="Votre message" enterkeyhint="send" autocomplete="off"><button type="button" class="send" aria-label="Envoyer">${icSend}</button>
 <input type="file" accept="image/*" hidden></div>
-<div class="pa-r">Vos informations servent uniquement à traiter votre demande. <a href="mentions-legales.html#donnees">En savoir plus</a></div>`;
+<div class="pa-r">Vos informations servent uniquement à traiter votre demande. <a href="/mentions-legales#donnees">En savoir plus</a></div>`;
 document.body.append(fab,panel);
 const $m=panel.querySelector('.pa-m'),$c=panel.querySelector('.pa-c'),$i=panel.querySelector('input[type=text]'),$file=panel.querySelector('input[type=file]'),$prog=[...panel.querySelectorAll('.pa-prog i')];
 let started=false,tease=null;
